@@ -1,0 +1,1391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALFA IAS ACADEMY - TEST PAPER FOR DAY 7</title>
+    <!-- Tailwind CSS for responsive layout and crisp academic styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Merriweather for formal exam typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Base typography and silent anti-selection protection */
+        html, body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+            -webkit-touch-callout: none;
+            background-color: #f1f5f9;
+            color: #0f172a;
+        }
+
+        .academy-title {
+            font-family: 'Merriweather', Georgia, serif;
+        }
+
+        /* Complete print suppression */
+        @media print {
+            html, body, * {
+                display: none !important;
+                visibility: hidden !important;
+                opacity: 0 !important;
+            }
+        }
+
+        /* Formal exam typography adjustments */
+        .question-text {
+            line-height: 1.7;
+            word-break: break-word;
+        }
+
+        .option-item {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen py-4 px-3 sm:py-8 sm:px-6 lg:px-8" oncontextmenu="return false;" oncopy="return false;" oncut="return false;" onpaste="return false;" ondragstart="return false;">
+
+    <!-- Main Exam Paper Container -->
+    <main id="exam-paper" class="max-w-4xl mx-auto bg-white border border-slate-300 rounded-xl shadow-md overflow-hidden">
+        
+        <!-- Dignified Academic Header Banner (Deep Navy Blue #1a365d with Crisp White & Gold Accents) -->
+        <header style="background-color: #1a365d;" class="border-b-4 border-amber-400 px-5 py-7 sm:px-10 sm:py-9 text-center text-white">
+            <h1 class="academy-title text-2xl sm:text-4xl font-black tracking-wider text-white uppercase drop-shadow-sm">
+                ALFA IAS ACADEMY
+            </h1>
+            <h2 class="mt-2.5 text-base sm:text-xl font-bold tracking-widest text-amber-300 uppercase">
+                TEST PAPER FOR DAY 7
+            </h2>
+            <h3 class="mt-2 text-sm sm:text-lg font-semibold tracking-wide text-slate-100">
+                General Knowledge [TEST CODE 25ALFAGK007E]
+            </h3>
+            <div class="mt-5 pt-4 border-t border-blue-800/80 flex justify-center items-center">
+                <p class="text-sm sm:text-base font-bold text-amber-300 bg-blue-950/70 px-5 py-1.5 rounded-full border border-amber-400/50 tracking-wide">
+                    Duration : 2 Hours
+                </p>
+            </div>
+        </header>
+
+        <!-- Questions Container -->
+        <section id="questions-container" class="divide-y divide-slate-200 px-4 sm:px-10 py-2">
+            <!-- All 100 questions rendered dynamically via script -->
+        </section>
+
+        <!-- Minimal Formal End Marker -->
+        <footer class="border-t border-slate-300 bg-slate-50 py-5 px-6 text-center">
+            <p class="text-xs sm:text-sm font-semibold tracking-widest text-slate-500 uppercase">
+                *** END OF QUESTION PAPER ***
+            </p>
+        </footer>
+    </main>
+
+    <script>
+        (function () {
+            'use strict';
+
+            // All 100 Questions strictly without answers
+            const questionsData = [
+                {
+                    num: 1,
+                    text: "Observe the following statements as to the village administration during the Mughal rule.",
+                    statements: [
+                        "I. It was in the hands of Shigdar",
+                        "II. It was also a judicial agency for disposing of cases involving disputes among the villagers."
+                    ],
+                    subQuestion: "Which of the above statements are correct ?",
+                    options: [
+                        "(A) Only I is true",
+                        "(B) Only II is true",
+                        "(C) Both I and II are true",
+                        "(D) Both I and II are false"
+                    ]
+                },
+                {
+                    num: 2,
+                    text: "Which of the following statements are true with regard to ordinary bills in the State ?",
+                    statements: [
+                        "(a) The Governor may give his assent to the bill, the bill then becomes an act.",
+                        "(b) The Governor may withhold his assent, the bill then ends and does not become an act.",
+                        "(c) The Governor may return the bill for reconsideration of the House or Houses again and again present to the Governor, he can again refuse to give his assent and kill the bill.",
+                        "(d) He may reserve the bill for the Consideration of the President."
+                    ],
+                    options: [
+                        "(A) a, c, d",
+                        "(B) b, c, d",
+                        "(C) a, b, d",
+                        "(D) a, b, c"
+                    ]
+                },
+                {
+                    num: 3,
+                    text: "Match List I with List II.",
+                    match: {
+                        leftTitle: "List I",
+                        left: [
+                            "(a) Reorganisation of the States",
+                            "(b) 42nd Amendment Act",
+                            "(c) 61st Amendment Act",
+                            "(d) 44th Amendment"
+                        ],
+                        rightTitle: "List II",
+                        right: [
+                            "1. 1976",
+                            "2. 1988",
+                            "3. 1978",
+                            "4. 1956"
+                        ]
+                    },
+                    codeHeader: "Codes:\n      a   b   c   d",
+                    options: [
+                        "(A) 4   1   2   3",
+                        "(B) 3   2   1   4",
+                        "(C) 1   3   4   2",
+                        "(D) 2   4   3   1"
+                    ]
+                },
+                {
+                    num: 4,
+                    text: "Which of the following statements on “No Confidence Motion” is false ?",
+                    options: [
+                        "(A) It need not state the reasons for its adoption in the Lok Sabha",
+                        "(B) It can be moved against the Entire Council of Ministers only",
+                        "(C) It is moved for ascertaining the Confidence of Lok Sabha against Council of Ministers",
+                        "(D) If it is passed in the Lok Sabha, the Council of Ministers need not resign from office."
+                    ]
+                },
+                {
+                    num: 5,
+                    text: "Zonal Councils were set up in India on the recommendation of",
+                    options: [
+                        "(A) 1956 – States Reorgansation Act",
+                        "(B) 1966-70 – Administrative Reforms Commission",
+                        "(C) 1977 – West Bengal document on Centre-State Relations",
+                        "(D) 1983 – Sarkaria Commission"
+                    ]
+                },
+                {
+                    num: 6,
+                    text: "Choose the correct answer from the following statements.",
+                    statements: [
+                        "I. Indian President is an elected head.",
+                        "II. He is liable to impeachment.",
+                        "III. His powers are par with the President of the USA."
+                    ],
+                    options: [
+                        "(A) I is correct",
+                        "(B) I and II are correct",
+                        "(C) II only correct",
+                        "(D) III only correct"
+                    ]
+                },
+                {
+                    num: 7,
+                    text: "Which of the following pairs are correctly matched ?",
+                    statements: [
+                        "I. Eleventh Schedule – Specifies the powers, authority and responsibilities of the municipalities",
+                        "II. Twelfth Schedule - Specifies the powers, authority and responsibilities of the Panchayats",
+                        "III. Second Schedule – Names of States and their territorial jurisdiction",
+                        "IV. Eighth Schedule – Languages recognized by the Constitution."
+                    ],
+                    options: [
+                        "(A) I",
+                        "(B) II",
+                        "(C) III",
+                        "(D) IV"
+                    ]
+                },
+                {
+                    num: 8,
+                    text: "The First Article of the Constitution declares that India is a",
+                    options: [
+                        "(A) United States",
+                        "(B) Union of States",
+                        "(C) Federal States",
+                        "(D) All are correct"
+                    ]
+                },
+                {
+                    num: 9,
+                    text: "Which one of the following is not a basic structure of Indian Constitution ?",
+                    options: [
+                        "(A) Democracy",
+                        "(B) Secularism",
+                        "(C) Separation of Powers",
+                        "(D) Free and Fair Elections"
+                    ]
+                },
+                {
+                    num: 10,
+                    text: "From the following, point out the statement not related to the recommendation of Jean Drez Committee Report 2010.",
+                    options: [
+                        "(A) The wages under MGNREGS should be linked to inflation",
+                        "(B) Wage rate should be revised upwards every three months in line with Consumer Price Index for Agricultural Labourers (CPIAL)",
+                        "(C) Wage should be consistent with Minimum Wages Act 1948",
+                        "(D) Working hours under the scheme should be reduced from nine hours to seven hours a day."
+                    ]
+                },
+                {
+                    num: 11,
+                    text: "Zero interest EMI scheme in 2013 by which of the following bodies ?",
+                    options: [
+                        "(A) Central Government",
+                        "(B) SEBI",
+                        "(C) RBI",
+                        "(D) Planning Commission"
+                    ]
+                },
+                {
+                    num: 12,
+                    text: "Which one of the following is not used to estimate National Income ?",
+                    options: [
+                        "(A) Product Method",
+                        "(B) Investment Method",
+                        "(C) Expenditure Method",
+                        "(D) Income Method"
+                    ]
+                },
+                {
+                    num: 13,
+                    text: "The “Food For Work” programme was restructured and renamed as",
+                    options: [
+                        "(A) Integrated Rural Development Programme (IRDP)",
+                        "(B) Drought Prone Area Programme (DPAP)",
+                        "(C) Rural Landless Employment Guarantee Programme (RLEGP)",
+                        "(D) National Rural Employment Programme (NREP)"
+                    ]
+                },
+                {
+                    num: 14,
+                    text: "Fiscal Deficit =",
+                    options: [
+                        "(A) Budget Deficit + Market borrowings & Liabilities",
+                        "(B) Primary Deficit + Interest Payments",
+                        "(C) Total Receipts – Total Expenditure",
+                        "(D) None of the above"
+                    ]
+                },
+                {
+                    num: 15,
+                    text: "The result of fourth All India Census of Micro, Small and Medium Enterprises was published in",
+                    options: [
+                        "(A) 2009-2010",
+                        "(B) 2010-2011",
+                        "(C) 2011-2012",
+                        "(D) 2012-2013"
+                    ]
+                },
+                {
+                    num: 16,
+                    text: "Match the following :",
+                    match: {
+                        leftTitle: "List I",
+                        left: [
+                            "(a) Rukmani Devi",
+                            "(b) Shoba Naidu",
+                            "(c) Sadhna Bose",
+                            "(d) Damayanti Joshi"
+                        ],
+                        rightTitle: "List II",
+                        right: [
+                            "1. Manipuri",
+                            "2. Kathak",
+                            "3. Bharatanatyam",
+                            "4. Kuchipudi"
+                        ]
+                    },
+                    codeHeader: "Codes :\n      a   b   c   d",
+                    options: [
+                        "(A) 1   3   4   2",
+                        "(B) 1   4   3   2",
+                        "(C) 3   4   1   2",
+                        "(D) 3   1   2   4"
+                    ]
+                },
+                {
+                    num: 17,
+                    text: "Match the following :",
+                    match: {
+                        leftTitle: "List I (Prime Ministers)",
+                        left: [
+                            "(a) Jawaharlal Nehru",
+                            "(b) Indira Gandhi",
+                            "(c) Morarji Desai",
+                            "(d) V.P.Singh"
+                        ],
+                        rightTitle: "List II (Concept of Beauracracy)",
+                        right: [
+                            "1. Neutral Beauracracy",
+                            "2. Committed Beauracracy",
+                            "3. Social justice based Beauracracy",
+                            "4. Development oriented Beauracracy"
+                        ]
+                    },
+                    codeHeader: "Codes :\n      a   b   c   d",
+                    options: [
+                        "(A) 4   2   1   3",
+                        "(B) 1   2   3   4",
+                        "(C) 1   3   4   2",
+                        "(D) 1   2   4   3"
+                    ]
+                },
+                {
+                    num: 18,
+                    text: "Consider the following statements :",
+                    statements: [
+                        "Assertion (A) : Insectivorous plants digest proteins of insect body.",
+                        "Reason (R) : Insectivorous plants grow in Nitrogen (N2) deficient soil."
+                    ],
+                    options: [
+                        "(A) (A) is true but (R) does not explain (A)",
+                        "(B) Both (A) and (R) true and (R) explains (A)",
+                        "(C) (A) is true, (R) is false",
+                        "(D) Both (A) and (R) are false"
+                    ]
+                },
+                {
+                    num: 19,
+                    text: "The Constitution of India was finally adopted on",
+                    options: [
+                        "(A) 26th December 1949",
+                        "(B) 26th January 1950",
+                        "(C) 26th November 1949",
+                        "(D) 30th November 1949"
+                    ]
+                },
+                {
+                    num: 20,
+                    text: "In which case held in the Supreme Court was the “Basic Structures of Constitution” created ?",
+                    options: [
+                        "(A) Kesavananth Bharathi Case",
+                        "(B) Golaknath Case",
+                        "(C) Minarva Mills Case",
+                        "(D) Life Insurance Corporation of India case"
+                    ]
+                },
+                {
+                    num: 21,
+                    text: "Dual-energy X-ray absorptiometry (DEXA) is used to measure–",
+                    options: [
+                        "(A) spread of solid tumour",
+                        "(B) bone density",
+                        "(C) ulcerous growth in stomach",
+                        "(D) extent of brain haemorrhage"
+                    ]
+                },
+                {
+                    num: 22,
+                    text: "Human blood is a viscous fluid. This-viscosity is due to–",
+                    options: [
+                        "(A) proteins in blood",
+                        "(B) platelets in plasma",
+                        "(C) sodium in serum",
+                        "(D) RBC and WBC in blood"
+                    ]
+                },
+                {
+                    num: 23,
+                    text: "Cancer is more common in older people because–",
+                    options: [
+                        "(A) their immune systems have degenerated",
+                        "(B) the supply of certain hormones declines with age",
+                        "(C) their bodies are unable to adjust to the changing environment",
+                        "(D) they have accumulated more mutations"
+                    ]
+                },
+                {
+                    num: 24,
+                    text: "What would happen if human blood becomes acidic (low pH) ?",
+                    options: [
+                        "(A) Oxygen-carrying capacity of haemoglobin is increased",
+                        "(B) Oxygen-carrying capacity of haemoglobin is decreased",
+                        "(C) RBC count increases",
+                        "(D) RBC count decreases"
+                    ]
+                },
+                {
+                    num: 25,
+                    text: "Which one among the following statements about blood transfusion is correct ?\nBlood group B can give blood to–",
+                    options: [
+                        "(A) blood group B, and receive from group AB",
+                        "(B) blood groups B and AB, and receive from group B",
+                        "(C) blood groups B and AB, and receive from group A",
+                        "(D) blood group O, and receive from group B"
+                    ]
+                },
+                {
+                    num: 26,
+                    text: "Confirmation of the presence of Higgs Boson will justify–",
+                    options: [
+                        "(A) both the standard model and superstring theory",
+                        "(B) the unification of all the four fundamental forces",
+                        "(C) the steady-state model of the universe",
+                        "(D) the mass of the fundamental particles"
+                    ]
+                },
+                {
+                    num: 27,
+                    text: "The gastrointestinal hormones namely secretin and cholecystokinin secreted by duodenal epithelium activate respectively which organs to discharge their secretions ?",
+                    options: [
+                        "(A) Pancreas and gallbladder",
+                        "(B) Gallbladder and stomach",
+                        "(C) Pancreas and stomach",
+                        "(D) Stomach and small intestine"
+                    ]
+                },
+                {
+                    num: 28,
+                    text: "Milk is unique in its nutritive value. However, it is a poor source of–",
+                    options: [
+                        "(A) calcium",
+                        "(B) iron",
+                        "(C) copper",
+                        "(D) sodium"
+                    ]
+                },
+                {
+                    num: 29,
+                    text: "The elements of a group in the periodic table–",
+                    options: [
+                        "(A) have similar chemical properties.",
+                        "(B) have consecutive atomic numbers.",
+                        "(C) are isobars.",
+                        "(D) are isotopes."
+                    ]
+                },
+                {
+                    num: 30,
+                    text: "Which one of the following polymers is used for making bulletproof material ?",
+                    options: [
+                        "(A) Polyvinyl chloride",
+                        "(B) Polystyrene",
+                        "(C) Polyethylene",
+                        "(D) Polyamide"
+                    ]
+                },
+                {
+                    num: 31,
+                    text: "The pH of human blood is normally around–",
+                    options: [
+                        "(A) 4.5–5.5",
+                        "(B) 5.5–6.5",
+                        "(C) 7.5–8.0",
+                        "(D) 8.5–9.0"
+                    ]
+                },
+                {
+                    num: 32,
+                    text: "The pH of fresh groundwater slightly decreases upon exposure to air because–",
+                    options: [
+                        "(A) carbon dioxide from air is dissolved in the water.",
+                        "(B) oxygen from air is dissolved in the water.",
+                        "(C) the dissolved carbon dioxide of the groundwater escapes into air.",
+                        "(D) the dissolved oxygen of the groundwater escapes into air."
+                    ]
+                },
+                {
+                    num: 33,
+                    text: "Which one of the following vitamins is necessary for blood clotting?",
+                    options: [
+                        "(A) Vitamin A",
+                        "(B) Vitamin D",
+                        "(C) Vitamin K",
+                        "(D) Vitamin C"
+                    ]
+                },
+                {
+                    num: 34,
+                    text: "Which of the following produces the widely used antibiotic penicillin ?",
+                    options: [
+                        "(A) An algae",
+                        "(B) A bacterium",
+                        "(C) A synthetic process",
+                        "(D) A fungus"
+                    ]
+                },
+                {
+                    num: 35,
+                    text: "What forms the largest part of most diets ?",
+                    options: [
+                        "(A) Nucleic acid",
+                        "(B) Proteins",
+                        "(C) Carbohydrates",
+                        "(D) Lipids"
+                    ]
+                },
+                {
+                    num: 36,
+                    text: "Acid present in Tamarind is—",
+                    options: [
+                        "(A) Citric acid",
+                        "(B) Acetic acid",
+                        "(C) Tartaric acid",
+                        "(D) Oxalic acid"
+                    ]
+                },
+                {
+                    num: 37,
+                    text: "Which of the following diseases is caused by a viral infection ?",
+                    options: [
+                        "(A) Typhoid",
+                        "(B) Cholera",
+                        "(C) Common cold",
+                        "(D) Tetanus"
+                    ]
+                },
+                {
+                    num: 38,
+                    text: "Given below is an approximate composition of a substance–",
+                    statements: [
+                        "CaO 60-70%",
+                        "SiO2 20-25%",
+                        "Al2O3 5-10%",
+                        "Fe2O3 2-3%"
+                    ],
+                    subQuestion: "The substance is",
+                    options: [
+                        "(A) Plaster of Paris",
+                        "(B) Cement",
+                        "(C) Marble Stone",
+                        "(D) Quartz"
+                    ]
+                },
+                {
+                    num: 39,
+                    text: "In KMnO4 molecule, the oxidation states of the elements Potassium (K), Manganese (Mn) and Oxygen (O) are respectively–",
+                    options: [
+                        "(A) + 1, + 5, – 2",
+                        "(B) + 1, + 7, – 2",
+                        "(C) 0, 0, 0",
+                        "(D) + 1, + 7, 0"
+                    ]
+                },
+                {
+                    num: 40,
+                    text: "In 1585-86 the only Rajput who held the mansab of 5000 was—",
+                    options: [
+                        "(A) Raja Bhagwant Das",
+                        "(B) Raja Raisingh of Bikaner",
+                        "(C) Raja Man Singh",
+                        "(D) Rai Surjan Hada"
+                    ]
+                },
+                {
+                    num: 41,
+                    text: "A tank is filled by one pipe in 6 hours and another in 4 hours. If both pipes are open for 2 hours and then the first pipe is closed, how long will it take to fill the tank completely?",
+                    options: [
+                        "A) 2 hours",
+                        "B) 3 hours",
+                        "C) 4 hours",
+                        "D) 5 hours"
+                    ]
+                },
+                {
+                    num: 42,
+                    text: "If a pipe can fill a tank in 8 hours and another pipe can fill the same tank in 12 hours, what is the combined rate of filling the tank?",
+                    options: [
+                        "A) 1/4 tank/hour",
+                        "B) 1/6 tank/hour",
+                        "C) 1/8 tank/hour",
+                        "D) 1/3 tank/hour"
+                    ]
+                },
+                {
+                    num: 43,
+                    text: "If a man can paint a house in 18 hours, how long will it take him to paint 3 houses?",
+                    options: [
+                        "(A) 54 hours",
+                        "(B) 60 hours",
+                        "(C) 72 hours",
+                        "(D) 36 hours"
+                    ]
+                },
+                {
+                    num: 44,
+                    text: "A and B can complete a work in 10 days. If B alone can do it in 15 days, how long will A take to finish the work alone?",
+                    options: [
+                        "(A) 30 days",
+                        "(B) 25 days",
+                        "(C) 20 days",
+                        "(D) 15 days"
+                    ]
+                },
+                {
+                    num: 45,
+                    text: "Reena and Shalu are partners in a business. Reena invests Rs.35,000 for 8 months and Shaloo invests Rs.42,000 for 10 months. Out of a profit of Rs.31,750, Reena’s share is :",
+                    options: [
+                        "(A) Rs.9471",
+                        "(B) Rs.12,628",
+                        "(C) Rs.18,040",
+                        "(D) Rs.18,942"
+                    ]
+                },
+                {
+                    num: 46,
+                    text: "In a camp, there is a meal for 120 men or 200 children. If 150 children have taken the meal, how many men will be catered to with the remaining meal ?",
+                    options: [
+                        "(A) 20",
+                        "(B) 30",
+                        "(C) 40",
+                        "(D) 50"
+                    ]
+                },
+                {
+                    num: 47,
+                    text: "The ratio between the speeds of two trains is 7 : 8. If the second train runs 400 kms in 4 hours, then the speed of the first train is :",
+                    options: [
+                        "(A) 70 km/h",
+                        "(B) 75 km/h",
+                        "(C) 84 km/h",
+                        "(D) 87.5 km/h"
+                    ]
+                },
+                {
+                    num: 48,
+                    text: "A train 280 meter long, running with a speed of 63 km/h will pass a tree in :",
+                    options: [
+                        "(A) 15 seconds",
+                        "(B) 16 seconds",
+                        "(C) 18 seconds",
+                        "(D) 20 seconds"
+                    ]
+                },
+                {
+                    num: 49,
+                    text: "A man can swim at the speed of 5 kmph in still water. If the velocity of the river current is 1 kmph and it takes him 1 hour to swim to a place and come back, how far is the place ?",
+                    options: [
+                        "(A) 2.4 km",
+                        "(B) 2.5 km",
+                        "(C) 3 km",
+                        "(D) 3.6 km"
+                    ]
+                },
+                {
+                    num: 50,
+                    text: "A number when divided by 6 leaves a remainder 3. When the square of the number is divided by 6, the remainder is :",
+                    options: [
+                        "(A) 0",
+                        "(B) 1",
+                        "(C) 2",
+                        "(D) 3"
+                    ]
+                },
+                {
+                    num: 51,
+                    text: "What is the minimum number of states required for the ratification of an amendment affecting the federal structure?",
+                    options: [
+                        "(A) 5",
+                        "(B) 10",
+                        "(C) 15",
+                        "(D) 50% of the total states"
+                    ]
+                },
+                {
+                    num: 52,
+                    text: "Which amendment is known as the \"Mini-Constitution\"?",
+                    options: [
+                        "(A) 41st Amendment",
+                        "(B) 42nd Amendment",
+                        "(C) 43rd Amendment",
+                        "(D) 44th Amendment"
+                    ]
+                },
+                {
+                    num: 53,
+                    text: "Which of the following committees recommended the establishment of a three-tier system of Panchayati Raj?",
+                    options: [
+                        "(A) Balwant Rai Mehta Committee",
+                        "(B) Ashok Mehta Committee",
+                        "(C) GVK Rao Committee",
+                        "(D) Zonal Committee"
+                    ]
+                },
+                {
+                    num: 54,
+                    text: "How many members are there typically in a Municipal Corporation?",
+                    options: [
+                        "(A) 10-20",
+                        "(B) 30-100",
+                        "(C) 100-200",
+                        "(D) Varies by population"
+                    ]
+                },
+                {
+                    num: 55,
+                    text: "The State Election Commission is responsible for conducting elections for which local bodies?",
+                    options: [
+                        "(A) Municipalities only",
+                        "(B) Panchayati Raj Institutions only",
+                        "(C) Both A and B",
+                        "(D) None of the above"
+                    ]
+                },
+                {
+                    num: 56,
+                    text: "Which is NOT a function of local bodies?",
+                    options: [
+                        "(A) Maintaining public health",
+                        "(B) Regulating trade and commerce",
+                        "(C) Conducting foreign policy",
+                        "(D) Providing basic education"
+                    ]
+                },
+                {
+                    num: 57,
+                    text: "Which committee suggested that a two-tier system of Panchayati Raj would be more effective?",
+                    options: [
+                        "(A) Balwant Rai Mehta Committee",
+                        "(B) Ashok Mehta Committee",
+                        "(C) GVK Rao Committee",
+                        "(D) None of the above"
+                    ]
+                },
+                {
+                    num: 58,
+                    text: "What is the primary source of funding for rural local bodies?",
+                    options: [
+                        "(A) Donations",
+                        "(B) Grants from the central government",
+                        "(C) Local taxes",
+                        "(D) Foreign aid"
+                    ]
+                },
+                {
+                    num: 59,
+                    text: "Which article of the Indian Constitution deals with the amendment procedure?",
+                    options: [
+                        "(A) Article 368",
+                        "(B) Article 356",
+                        "(C) Article 370",
+                        "(D) Article 12"
+                    ]
+                },
+                {
+                    num: 60,
+                    text: "How many types of amendments are provided under the Indian Constitution?",
+                    options: [
+                        "(A) One",
+                        "(B) Two",
+                        "(C) Three",
+                        "(D) Four"
+                    ]
+                },
+                {
+                    num: 61,
+                    text: "The highest of all spring tides occurs at the time of–",
+                    options: [
+                        "(A) full or new moon in association with winter solstice",
+                        "(B) full or new moon in association with equinox",
+                        "(C) full or new moon in association with summer solstice",
+                        "(D) winter as well as summer solstices"
+                    ]
+                },
+                {
+                    num: 62,
+                    text: "Which one among the following is not a cause of generation of ocean currents?",
+                    options: [
+                        "(A) Planetary winds",
+                        "(B) Variation in ocean water temperature",
+                        "(C) Revolution of the earth",
+                        "(D) Shape and configuration of the coastlines"
+                    ]
+                },
+                {
+                    num: 63,
+                    text: "Which one among the following statements about the International Date Line is not correct?",
+                    options: [
+                        "(A) The International Date Line is largely based on the 180° meridian",
+                        "(B) The difference in time between the places just either side of the International Date Line is almost one day",
+                        "(C) The difference in time to the extent of one day on either side of the International Date Line is caused by inclined axis of the earth",
+                        "(D) The International Date Line mostly passes through the Pacific Ocean"
+                    ]
+                },
+                {
+                    num: 64,
+                    text: "If the time of a place located on 165° E meridian is 11:00 p.m. on Sunday, what would be the time at the place located on 165° W meridian?",
+                    options: [
+                        "(A) 11:00 p.m. on Sunday",
+                        "(B) 12:00 noon on Sunday",
+                        "(C) 1:00 a.m. on Sunday",
+                        "(D) 11:00 p.m. on Saturday"
+                    ]
+                },
+                {
+                    num: 65,
+                    text: "Which one among the following is not an igneous rock?",
+                    options: [
+                        "(A) Granite",
+                        "(B) Basalt",
+                        "(C) Gabbro",
+                        "(D) Gneiss"
+                    ]
+                },
+                {
+                    num: 66,
+                    text: "The Karewas of Kashmir refers to which among the following types of deposits?",
+                    options: [
+                        "(A) Aeolian and glacial",
+                        "(B) Fluvial",
+                        "(C) Lacustrine",
+                        "(D) Volcanic"
+                    ]
+                },
+                {
+                    num: 67,
+                    text: "On which one among the following islands does the Negrito tribe called 'the Onge' live ?",
+                    options: [
+                        "(A) North Andaman",
+                        "(B) Little Andaman",
+                        "(C) Little Nicobar",
+                        "(D) Great Nicobar"
+                    ]
+                },
+                {
+                    num: 68,
+                    text: "Veliconda Hills, which is a part of Eastern Ghats, is situated in–",
+                    options: [
+                        "(A) Odisha",
+                        "(B) Tamil Nadu",
+                        "(C) Karnataka",
+                        "(D) Andhra Pradesh"
+                    ]
+                },
+                {
+                    num: 69,
+                    text: "Match List-I with List-II and select the correct answer using the code given below the Lists :",
+                    match: {
+                        leftTitle: "List-I (Cement Production Centre)",
+                        left: [
+                            "A. Sikka",
+                            "B. Bhadrawati",
+                            "C. Ranchi",
+                            "D. Kurnool"
+                        ],
+                        rightTitle: "List-II (State)",
+                        right: [
+                            "1. Karnataka",
+                            "2. Jharkhand",
+                            "3. Gujarat",
+                            "4. Andhra Pradesh"
+                        ]
+                    },
+                    codeHeader: "Code:\n      A   B   C   D",
+                    options: [
+                        "(A) 3   1   2   4",
+                        "(B) 3   2   1   4",
+                        "(C) 4   1   2   3",
+                        "(D) 4   2   1   3"
+                    ]
+                },
+                {
+                    num: 70,
+                    text: "Consider the following statements :",
+                    statements: [
+                        "1. In any nation, human development outcomes are a function of economic growth, social policy and poverty reduction measures at the macro-level.",
+                        "2. The expansion of human development in terms of health and education attainment, reduction of income poverty and economic growth is linked in a synergistic manner.",
+                        "3. Investment in health and education can enhance human functioning which can eventually alleviate income poverty by improving employability.",
+                        "4. Resources generated through income poverty reduction and economic growth can be used to enhance human development."
+                    ],
+                    subQuestion: "Which of the statements given above are logical and correct?",
+                    options: [
+                        "(A) 1 and 2 only",
+                        "(B) 3 and 4 only",
+                        "(C) 1, 2, 3 and 4",
+                        "(D) 1, 2 and 3 only"
+                    ]
+                },
+                {
+                    num: 71,
+                    text: "Whether India is experiencing inclusive growth in the true sense can be assessed by looking at–",
+                    statements: [
+                        "1. the economic growth indicators of the different States of India",
+                        "2. whether different social groups like the SCs, STs and Minorities are getting excluded from the development process",
+                        "3. whether the government's various flagship programmes are reaching the socially excluded",
+                        "4. State-by-State human development profile"
+                    ],
+                    subQuestion: "Select the correct answer using the code given below–",
+                    options: [
+                        "(A) 1 only",
+                        "(B) 2, 3 and 4",
+                        "(C) 2 and 4 only",
+                        "(D) 1, 3 and 4"
+                    ]
+                },
+                {
+                    num: 72,
+                    text: "Besides representation, the Parliament of India is also a deliberative body with diverse functions. Which one among the following is not a function of the Parliament of India ?",
+                    options: [
+                        "(A) Ventilating the grievances of the people",
+                        "(B) Executing major policy decisions",
+                        "(C) Holding the government accountable for its actions and expenditure",
+                        "(D) Amending the Constitution"
+                    ]
+                },
+                {
+                    num: 73,
+                    text: "Which one among the following statements is not correct?",
+                    options: [
+                        "(A) The right conferred by Article 32 cannot be suspended except by virtue of Article 359 (1) of the Constitution of India",
+                        "(B) The enforcement of Articles 20 and 21 cannot be suspended",
+                        "(C) Punishments can be prescribed by a State legislation for offences under Part III of the Constitution of India",
+                        "(D) The Fundamental Rights can be abrogated by law made by the Parliament with regard to members of the forces charged with the maintenance of public order"
+                    ]
+                },
+                {
+                    num: 74,
+                    text: "Which allotropy of carbon is in rigid three-dimensional structures?",
+                    options: [
+                        "(A) Graphite",
+                        "(B) Fullerene",
+                        "(C) Diamond",
+                        "(D) Carbon black"
+                    ]
+                },
+                {
+                    num: 75,
+                    text: "What is the role of positive catalyst in a chemical reaction ?",
+                    options: [
+                        "(A) It increases the rate of reaction",
+                        "(B) It decreases the rate of reaction",
+                        "(C) It increases the yield of the products",
+                        "(D) It provides better purity of the products"
+                    ]
+                },
+                {
+                    num: 76,
+                    text: "Why hard water does not give lather with soap ?",
+                    options: [
+                        "(A) Hard water contains Ca and Mg ions which form precipitate with soap",
+                        "(B) Hard water contains sulphate and chloride ions which form precipitate",
+                        "(C) pH of hard water is high",
+                        "(D) pH of hard water is less"
+                    ]
+                },
+                {
+                    num: 77,
+                    text: "Which one among the following metals is used in fireworks to make a brilliant white light?",
+                    options: [
+                        "(A) Sodium",
+                        "(B) Magnesium",
+                        "(C) Aluminium",
+                        "(D) Silver"
+                    ]
+                },
+                {
+                    num: 78,
+                    text: "Which of the following gases in the atmosphere is/are responsible for acid rains?",
+                    statements: [
+                        "1. Oxides of sulphur",
+                        "2. Oxides of nitrogen",
+                        "3. Oxides of carbon"
+                    ],
+                    subQuestion: "Select the correct answer using the code given below–",
+                    options: [
+                        "(A) 1 and 2 only",
+                        "(B) 1 and 3 only",
+                        "(C) 2 only",
+                        "(D) 1, 2 and 3"
+                    ]
+                },
+                {
+                    num: 79,
+                    text: "Which one among the following gases readily combines with the haemoglobin of the blood ?",
+                    options: [
+                        "(A) Methane",
+                        "(B) Nitrogen dioxide",
+                        "(C) Carbon monoxide",
+                        "(D) Sulphur dioxide"
+                    ]
+                },
+                {
+                    num: 80,
+                    text: "In human, which one among the following, with reference to breathing, is correct?",
+                    options: [
+                        "(A) During inhalation, diaphragm relaxes",
+                        "(B) During exhalation, thorax cavity expands",
+                        "(C) During inhalation, intrapleural pressure becomes more negative",
+                        "(D) Unlike inhalation, normal exhalation is an active process"
+                    ]
+                },
+                {
+                    num: 81,
+                    text: "Which is the longest river in Tamil Nadu?",
+                    options: [
+                        "(A) Kaveri",
+                        "(B) Vaigai",
+                        "(C) Palar",
+                        "(D) Tamirabarani"
+                    ]
+                },
+                {
+                    num: 82,
+                    text: "Which river is known as the \"Ganga of the South\"?",
+                    options: [
+                        "(A) Godavari",
+                        "(B) Kaveri",
+                        "(C) Krishna",
+                        "(D) Tamirabarani"
+                    ]
+                },
+                {
+                    num: 83,
+                    text: "Which is the largest wildlife sanctuary in Tamil Nadu?",
+                    options: [
+                        "(A) Mudumalai",
+                        "(B) Anamalai",
+                        "(C) Kalakkad Mundanthurai",
+                        "(D) Vedanthangal"
+                    ]
+                },
+                {
+                    num: 84,
+                    text: "Mudumalai Wildlife Sanctuary is located near which hill range?",
+                    options: [
+                        "(A) Western Ghats",
+                        "(B) Eastern Ghats",
+                        "(C) Nilgiri Hills",
+                        "(D) Anamalai Hills"
+                    ]
+                },
+                {
+                    num: 85,
+                    text: "The river Tamirabarani originates from which mountain range?",
+                    options: [
+                        "(A) Western Ghats",
+                        "(B) Eastern Ghats",
+                        "(C) Nilgiri Hills",
+                        "(D) Anamalai Hills"
+                    ]
+                },
+                {
+                    num: 86,
+                    text: "Which river flows through the city of Madurai?",
+                    options: [
+                        "(A) Kaveri",
+                        "(B) Vaigai",
+                        "(C) Palar",
+                        "(D) Cooum"
+                    ]
+                },
+                {
+                    num: 87,
+                    text: "Which sanctuary is known for its large population of elephants?",
+                    options: [
+                        "(A) Periyar",
+                        "(B) Mudumalai",
+                        "(C) Anamalai",
+                        "(D) Kalakkad Mundanthurai"
+                    ]
+                },
+                {
+                    num: 88,
+                    text: "Vedanthangal Bird Sanctuary is famous for which type of wildlife?",
+                    options: [
+                        "(A) Mammals",
+                        "(B) Reptiles",
+                        "(C) Migratory birds",
+                        "(D) Amphibians"
+                    ]
+                },
+                {
+                    num: 89,
+                    text: "Which of the following rivers is a seasonal river in Tamil Nadu?",
+                    options: [
+                        "(A) Kaveri",
+                        "(B) Vaigai",
+                        "(C) Palar",
+                        "(D) All of the above"
+                    ]
+                },
+                {
+                    num: 90,
+                    text: "What is the main tributary of the Kaveri River?",
+                    options: [
+                        "(A) Bhavani",
+                        "(B) Vaigai",
+                        "(C) Amaravati",
+                        "(D) Noyyal"
+                    ]
+                },
+                {
+                    num: 91,
+                    text: "ANNA DARPAN system, is an initiative of which organization?",
+                    options: [
+                        "(A) NITI Aayog",
+                        "(B) National Disaster Management Authority (NDMA)",
+                        "(C) Agricultural and Processed Food Products Export Development Authority (APEDA)",
+                        "(D) Food Corporation of India (FCI)"
+                    ]
+                },
+                {
+                    num: 92,
+                    text: "What is the theme of “Chanakya Defence Dialogue-2024”, hosted by Indian Army?",
+                    options: [
+                        "(A) Drivers in Nation Building: Fuelling Growth through Comprehensive Security",
+                        "(B) India’s Path to Viksit Bharat",
+                        "(C) Securing India and Indo-Pacific Region",
+                        "(D) Innovations in Military Technology"
+                    ]
+                },
+                {
+                    num: 93,
+                    text: "Remission of Duties and Taxes on Exported Products scheme (RoDTEP), comes under which ministry?",
+                    options: [
+                        "(A) Ministry of Finance",
+                        "(B) Ministry of External Affairs",
+                        "(C) Ministry of Commerce and Industry",
+                        "(D) Ministry of Agriculture"
+                    ]
+                },
+                {
+                    num: 94,
+                    text: "Tsangyang Gyatso Peak is located in which state?",
+                    options: [
+                        "(A) Arunachal Pradesh",
+                        "(B) Assam",
+                        "(C) Sikkim",
+                        "(D) Uttarakhand"
+                    ]
+                },
+                {
+                    num: 95,
+                    text: "Researchers of which institution have developed a method to treat retinal tears and diabetic retinopathy?",
+                    options: [
+                        "(A) IIT Bombay",
+                        "(B) IIT Delhi",
+                        "(C) IIT Madras",
+                        "(D) IIT Kanpur"
+                    ]
+                },
+                {
+                    num: 96,
+                    text: "What is the objective of ‘PM E-DRIVE Scheme’ ?",
+                    options: [
+                        "(A) Promote Electric Vehicle (EV) adoption",
+                        "(B) Reduce public transportation usage",
+                        "(C) Increase petrol vehicle production",
+                        "(D) None of the above"
+                    ]
+                },
+                {
+                    num: 97,
+                    text: "Who became the first woman officer to serve as the Director-General of the Armed Forces Medical Services (DG AFMS)?",
+                    options: [
+                        "(A) Parisha Santoshi",
+                        "(B) Punita Arora",
+                        "(C) Arti Sarin",
+                        "(D) Shaliza Dhami"
+                    ]
+                },
+                {
+                    num: 98,
+                    text: "World Health Organisation has approved a real time diagnostic test called “Alinity m MPXV (monkeypox virus) assay”. The monkeypox virus is also called as",
+                    options: [
+                        "(A) Mpox",
+                        "(B) Zika",
+                        "(C) Dengue",
+                        "(D) Ebola"
+                    ]
+                },
+                {
+                    num: 99,
+                    text: "Which of the following are top four countries in terms of their forex reserves as of October 2024?",
+                    options: [
+                        "(A) China, Japan, Switzerland and India",
+                        "(B) United States, Australia, France and Russia",
+                        "(C) Ukraine, New Zealand, Bangladesh and Myanmar",
+                        "(D) UAE, Maldives, Singapore and Indonesia"
+                    ]
+                },
+                {
+                    num: 100,
+                    text: "National Wildlife Week 2024",
+                    options: [
+                        "(A) September 1-7",
+                        "(B) October 2-8",
+                        "(C) November 10-16",
+                        "(D) December 20-26"
+                    ]
+                }
+            ];
+
+            // Render all 100 questions into the DOM cleanly
+            function renderQuestions() {
+                const container = document.getElementById('questions-container');
+                if (!container) return;
+
+                const fragment = document.createDocumentFragment();
+
+                questionsData.forEach((q) => {
+                    const article = document.createElement('article');
+                    article.className = 'py-5 sm:py-6';
+
+                    const qHeader = document.createElement('div');
+                    qHeader.className = 'flex items-start gap-2.5 sm:gap-3';
+
+                    const numSpan = document.createElement('span');
+                    numSpan.className = 'font-bold text-slate-900 text-sm sm:text-base min-w-[2.1rem] pt-0.5';
+                    numSpan.textContent = q.num + '.';
+
+                    const bodyDiv = document.createElement('div');
+                    bodyDiv.className = 'flex-1 min-w-0';
+
+                    const mainText = document.createElement('p');
+                    mainText.className = 'question-text font-medium text-slate-900 text-sm sm:text-base whitespace-pre-line';
+                    mainText.textContent = q.text;
+                    bodyDiv.appendChild(mainText);
+
+                    // Match List I & List II block
+                    if (q.match) {
+                        const matchGrid = document.createElement('div');
+                        matchGrid.className = 'mt-3 mb-2 grid grid-cols-1 sm:grid-cols-2 gap-3 bg-slate-50 border border-slate-200 rounded-lg p-3 sm:p-4 text-sm sm:text-base';
+
+                        const leftCol = document.createElement('div');
+                        const leftTitle = document.createElement('div');
+                        leftTitle.className = 'font-semibold text-slate-800 mb-1.5 underline decoration-slate-300';
+                        leftTitle.textContent = q.match.leftTitle;
+                        leftCol.appendChild(leftTitle);
+
+                        q.match.left.forEach(item => {
+                            const p = document.createElement('p');
+                            p.className = 'text-slate-800 py-0.5';
+                            p.textContent = item;
+                            leftCol.appendChild(p);
+                        });
+
+                        const rightCol = document.createElement('div');
+                        const rightTitle = document.createElement('div');
+                        rightTitle.className = 'font-semibold text-slate-800 mb-1.5 underline decoration-slate-300';
+                        rightTitle.textContent = q.match.rightTitle;
+                        rightCol.appendChild(rightTitle);
+
+                        q.match.right.forEach(item => {
+                            const p = document.createElement('p');
+                            p.className = 'text-slate-800 py-0.5';
+                            p.textContent = item;
+                            rightCol.appendChild(p);
+                        });
+
+                        matchGrid.appendChild(leftCol);
+                        matchGrid.appendChild(rightCol);
+                        bodyDiv.appendChild(matchGrid);
+                    }
+
+                    // Multi-line statements / assertions
+                    if (q.statements && q.statements.length > 0) {
+                        const stmtBox = document.createElement('div');
+                        stmtBox.className = 'mt-2.5 pl-2.5 sm:pl-4 border-l-2 border-slate-300 space-y-1.5 text-sm sm:text-base text-slate-800';
+                        q.statements.forEach(stmt => {
+                            const p = document.createElement('p');
+                            p.className = 'question-text';
+                            p.textContent = stmt;
+                            stmtBox.appendChild(p);
+                        });
+                        bodyDiv.appendChild(stmtBox);
+                    }
+
+                    // Sub-question prompt
+                    if (q.subQuestion) {
+                        const subQ = document.createElement('p');
+                        subQ.className = 'mt-2.5 font-medium text-slate-900 text-sm sm:text-base';
+                        subQ.textContent = q.subQuestion;
+                        bodyDiv.appendChild(subQ);
+                    }
+
+                    // Code header for matching questions
+                    if (q.codeHeader) {
+                        const codeHead = document.createElement('pre');
+                        codeHead.className = 'mt-2.5 font-sans font-semibold text-xs sm:text-sm text-slate-700 leading-relaxed';
+                        codeHead.textContent = q.codeHeader;
+                        bodyDiv.appendChild(codeHead);
+                    }
+
+                    // Options grid
+                    const isShortOptions = q.options.every(opt => opt.length <= 28);
+                    const optionsGrid = document.createElement('div');
+                    optionsGrid.className = isShortOptions
+                        ? 'mt-3 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2'
+                        : 'mt-3 grid grid-cols-1 gap-y-2';
+
+                    q.options.forEach(opt => {
+                        const optDiv = document.createElement('div');
+                        optDiv.className = 'option-item text-sm sm:text-base text-slate-800 pl-1';
+                        optDiv.textContent = opt;
+                        optionsGrid.appendChild(optDiv);
+                    });
+
+                    bodyDiv.appendChild(optionsGrid);
+                    qHeader.appendChild(numSpan);
+                    qHeader.appendChild(bodyDiv);
+                    article.appendChild(qHeader);
+                    fragment.appendChild(article);
+                });
+
+                container.appendChild(fragment);
+            }
+
+            // Silent protection against copying, right-click, shortcuts, and printing
+            function initSilentProtection() {
+                const blockEvent = function (e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    return false;
+                };
+
+                ['contextmenu', 'copy', 'cut', 'paste', 'selectstart', 'dragstart'].forEach(evt => {
+                    document.addEventListener(evt, blockEvent, true);
+                });
+
+                document.addEventListener('keydown', function (e) {
+                    const key = (e.key || '').toLowerCase();
+                    const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+                    if (
+                        (ctrlOrMeta && ['p', 'c', 'x', 's', 'u', 'a'].includes(key)) ||
+                        e.key === 'F12' ||
+                        (ctrlOrMeta && e.shiftKey && ['i', 'j', 'c'].includes(key))
+                    ) {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        return false;
+                    }
+                }, true);
+
+                window.addEventListener('beforeprint', function () {
+                    document.body.style.display = 'none';
+                });
+
+                window.addEventListener('afterprint', function () {
+                    document.body.style.display = '';
+                });
+
+                if (window.matchMedia) {
+                    const mediaQueryList = window.matchMedia('print');
+                    const handlePrintMedia = function (mql) {
+                        document.body.style.display = mql.matches ? 'none' : '';
+                    };
+                    if (mediaQueryList.addEventListener) {
+                        mediaQueryList.addEventListener('change', handlePrintMedia);
+                    } else if (mediaQueryList.addListener) {
+                        mediaQueryList.addListener(handlePrintMedia);
+                    }
+                }
+            }
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', function () {
+                    renderQuestions();
+                    initSilentProtection();
+                });
+            } else {
+                renderQuestions();
+                initSilentProtection();
+            }
+        })();
+    </script>
+</body>
+</html>
